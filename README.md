@@ -24,3 +24,10 @@ Neutral reviews are hard for the model. Only about half of the
 reviews predicted Negative are rated 1-2 stars.
 
 Built with AI assistance.
+
+## Steps in the notebook
+1. Small test on a few hand-written reviews
+2. Test on 120 reviews (40 per class): 70% accuracy
+3. Improved the prompt with examples and compared on 120 new
+   reviews: 70.8% to 72.5%
+4. Final test on all 3,070 reviews: 84.3% accuracy
